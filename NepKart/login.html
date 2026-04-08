@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: black;
+        color: white;
+    }
+
+    .container {
+        display: flex;
+        height: 100vh;
+    }
+
+    .left {
+        width: 50%;
+        padding: 60px;
+        background-color: #111;
+    }
+
+    .left h1 {
+        color: #ff6600;
+    }
+
+    .right {
+        width: 50%;
+        padding: 60px;
+        background-color: #000;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        background: #222;
+        border: 1px solid #555;
+        color: white;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background-color: #ff6600;
+        border: none;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #e65c00;
+    }
+
+    a {
+        color: #ff6600;
+        text-decoration: none;
+    }
+
+    .small {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    .icon{
+        font-size: 2rem;
+        transition: 0.2s;
+    }
+    .logo{
+    width: 400px;
+    height: auto;
+    
+    }
+    .icon:hover{
+        color:#d65a07 ;
+        transform: scale(1.5);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <!-- Left Side -->
+    <div class="left">
+        <a href="shopnow.html"><img class="logo" src="logo.png" alt="logo"></a>
+        <h2>Nepal's marketplace, your doorstep.</h2>
+        <p>Shop from verified local artisans across all districts.</p>
+        <p class="small">Supports eSewa • Khalti • Cash on Delivery</p>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+        <h2>Welcome back</h2>
+        <p>Sign in to your account</p>
+
+        <label>Email or phone</label>
+        <input type="text" placeholder="Enter email or phone">
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password">
+
+        <p class="small"><a href="#">Forgot password?</a></p>
+
+        <button>Sign in</button>
+
+        <p class="small">or continue with</p>
+        <p>
+            <a href="#" class="icon"><i class="fa-brands fa-google"></i></a> or
+            <a href="#" class="icon"><i class="fa-brands fa-facebook"></i></a>
+        </p>
+
+        <p class="small">
+            Don't have an account? <a href="registration.html">Register</a>
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

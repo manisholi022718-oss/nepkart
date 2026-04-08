@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>YetiShop Signup</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 40%;
+    background: #d7ebe6;
+    padding: 50px;
+}
+
+.left h1 {
+    color: #8b3a2f;
+    margin-bottom: 40px;
+}
+
+.step {
+    margin: 20px 0;
+}
+
+.step span {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background: #2c9c88;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    margin-right: 10px;
+}
+
+.info-box {
+    background: white;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* RIGHT SIDE */
+.right {
+    width: 60%;
+    padding: 50px;
+}
+
+.right h2 {
+    margin-bottom: 10px;
+}
+
+.form-group {
+    margin: 15px 0;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #d65a31;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #bf4e2b;
+}
+
+.small-text {
+    font-size: 12px;
+    color: gray;
+}
+.logo{
+    width: 180px;
+    height: auto;
+    
+</style>
+</head>
+
+<body>
+
+<!-- LEFT SIDE -->
+<div class="left">
+     <a href="index1.html"><img class="logo" src="logo.png" alt="logo"></a>
+
+    <div class="step"><span>1</span> Create account<br><small>Your personal details</small></div>
+    <div class="step"><span>2</span> Verify number<br><small>OTP to your phone</small></div>
+    <div class="step"><span>3</span> Start shopping<br><small>Browse local products</small></div>
+
+    <div class="info-box">
+        <strong>Why join YetiShop?</strong>
+        <ul>
+            <li>Support local Nepali sellers</li>
+            <li>Pay with eSewa, Khalti or COD</li>
+            <li>Full buyer protection guarantee</li>
+            <li>Browse in Nepali or English</li>
+        </ul>
+    </div>
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="right">
+    <h2>Create your account</h2>
+    <p class="small-text">Join thousands of Nepali shoppers</p>
+
+    <div class="row">
+        <div class="form-group">
+            <label>First name</label>
+            <input type="text" placeholder="First name">
+        </div>
+
+        <div class="form-group">
+            <label>Last name</label>
+            <input type="text" placeholder="Last name">
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Email address</label>
+        <input type="email" placeholder="abc@gmail.com">
+    </div>
+
+    <div class="form-group">
+        <label>Phone number</label>
+        <input type="text" placeholder="+977 97XXXXXXXX">
+    </div>
+
+    <div class="form-group">
+        <label>District</label>
+        <select>
+            <option>Select your district</option>
+           <option>Achham</option>
+<option>Arghakhanchi</option>
+<option>Baglung</option>
+<option>Baitadi</option>
+<option>Bajhang</option>
+<option>Bajura</option>
+<option>Banke</option>
+<option>Bara</option>
+<option>Bardiya</option>
+<option>Bhaktapur</option>
+<option>Bhojpur</option>
+<option>Chitwan</option>
+<option>Dadeldhura</option>
+<option>Dailekh</option>
+<option>Dang</option>
+<option>Darchula</option>
+<option>Dhading</option>
+<option>Dhankuta</option>
+<option>Dhanusha</option>
+<option>Dolakha</option>
+<option>Dolpa</option>
+<option>Doti</option>
+<option>Gorkha</option>
+<option>Gulmi</option>
+<option>Humla</option>
+<option>Ilam</option>
+<option>Jajarkot</option>
+<option>Jhapa</option>
+<option>Jumla</option>
+<option>Kailali</option>
+<option>Kalikot</option>
+<option>Kanchanpur</option>
+<option>Kapilvastu</option>
+<option>Kaski</option>
+<option>Kathmandu</option>
+<option>Kavrepalanchok</option>
+<option>Khotang</option>
+<option>Lalitpur</option>
+<option>Lamjung</option>
+<option>Mahottari</option>
+<option>Makwanpur</option>
+<option>Manang</option>
+<option>Morang</option>
+<option>Mugu</option>
+<option>Mustang</option>
+<option>Myagdi</option>
+<option>Nawalparasi East (Nawalpur)</option>
+<option>Nawalparasi West (Parasi)</option>
+<option>Nuwakot</option>
+<option>Okhaldhunga</option>
+<option>Palpa</option>
+<option>Panchthar</option>
+<option>Parbat</option>
+<option>Parsa</option>
+<option>Pyuthan</option>
+<option>Ramechhap</option>
+<option>Rasuwa</option>
+<option>Rautahat</option>
+<option>Rolpa</option>
+<option>Rukum East</option>
+<option>Rukum West</option>
+<option>Rupandehi</option>
+<option>Salyan</option>
+<option>Sankhuwasabha</option>
+<option>Saptari</option>
+<option>Sarlahi</option>
+<option>Sindhuli</option>
+<option>Sindhupalchok</option>
+<option>Siraha</option>
+<option>Solukhumbu</option>
+<option>Sunsari</option>
+<option>Surkhet</option>
+<option>Syangja</option>
+<option>Tanahun</option>
+<option>Taplejung</option>
+<option>Terhathum</option>
+<option>Udayapur</option>
+
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="Minimun 8 characters">
+        <p class="small-text">Use a mix of letters, numbers and symbols</p>
+    </div>
+
+    <div class="form-group">
+        <input type="checkbox"> I agree to Terms & Privacy Policy
+    </div>
+
+    <button>Create account & verify phone</button>
+
+    <p class="small-text">Already have an account? Sign in</p>
+</div>
+
+</body>
+</html>
